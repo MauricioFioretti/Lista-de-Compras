@@ -8,7 +8,7 @@ header.appendChild(titulo)
 
 //Agrego el h1 a la section titulo
 const h1 = document.createElement("h1")
-h1.innerText = "Lista de Compras"
+h1.innerText = "Lista de Compras:"
 titulo.appendChild(h1)
 
 //Selecciono el main
